@@ -1,0 +1,1 @@
+Explicación del funcionamiento de la app en sí, junto con imágenes de ser necesario.
