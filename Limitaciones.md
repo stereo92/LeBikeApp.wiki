@@ -1,0 +1,1 @@
+Explicar limitaciones de la aplicación actual, o donde falla.
