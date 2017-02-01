@@ -1,0 +1,1 @@
+Explicar que hace la aplicación a grandes rasgos, incluido el enfoque y meta con que se program en esta etapa.
