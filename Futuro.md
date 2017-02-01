@@ -1,0 +1,1 @@
+Explicar que sigue con la app. Cuales son los siguientes pasos.
